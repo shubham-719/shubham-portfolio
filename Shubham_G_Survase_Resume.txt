@@ -1,0 +1,34 @@
+SHUBHAM G. SURVASE
+Computer Science Graduate | MERN Stack Developer | Software Developer
+Sastur, Dharashiv, Maharashtra, India
+Email: surwaseshubhm@gmail.com | Phone: +91 9764991522
+LinkedIn: linkedin.com/in/shubhm-surwase-117936375 | GitHub: github.com/shubham-719
+
+PROFESSIONAL SUMMARY
+Detail-oriented Computer Science graduate seeking an entry-level role in software development or IT services. Strong foundation in programming, web development, and database management. Quick learner, adaptable, and eager to contribute to organizational growth while continuously enhancing technical skills.
+
+TECHNICAL SKILLS
+Frontend: HTML, CSS, JavaScript, React.js
+Backend: Node.js, Express.js
+Database: SQL, MongoDB
+Programming Languages: C, C++, Java, Python
+Core Concepts: DBMS, OOPs, Data Structures
+
+PROJECT
+Voice-Based Virtual Assistant
+- Developed a voice-enabled virtual assistant web application using MERN Stack.
+- Implemented user command processing and predefined task execution.
+- Designed an interactive UI for real-time user responses.
+- Improved understanding of full-stack development, event handling, and API integration.
+Technologies: MongoDB, Express.js, React.js, Node.js
+
+EDUCATION
+B.Sc. Computer Science (BCS), Dayanand Science College, Latur, 70.61%, 2026
+HSC, Bharat Vidyalaya, Makani, 76.80%, 2022
+SSC, Shri Shanteshwar Vidyalaya, Sastur, 78.80%, 2020
+
+CERTIFICATIONS
+MSCIT Certification, 2022
+English Communication & Soft Skills, Sarathi CSMS (DEEP Diploma)
+Basic IT Skills, Sarathi CSMS (DEEP Diploma)
+Web Designing & Advanced Web Designing, Sarathi CSMS (DEEP Diploma)
